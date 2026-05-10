@@ -1,0 +1,2 @@
+# This directory stores trained ML model files.
+# Run `python3 training/train.py` to generate pose_classifier.joblib
